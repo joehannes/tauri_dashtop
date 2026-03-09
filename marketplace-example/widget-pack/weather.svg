@@ -1,0 +1,8 @@
+<svg viewBox="0 0 240 160" xmlns="http://www.w3.org/2000/svg">
+  <g id="base"><rect width="240" height="160" rx="14" fill="#0f172a"/></g>
+  <g id="surface"><circle cx="70" cy="65" r="25" fill="#facc15"/></g>
+  <g id="content"><text x="120" y="75" fill="white">23°C</text></g>
+  <g id="interactive"></g>
+  <g id="overlay"></g>
+  <g id="state"></g>
+</svg>
