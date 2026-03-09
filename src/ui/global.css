@@ -1,0 +1,10 @@
+html, body, #app { margin: 0; width: 100%; height: 100%; overflow: hidden; background: transparent; }
+#desktop-layer { position: fixed; inset: 0; pointer-events: none; }
+.layer { position: absolute; inset: 0; }
+#widgets-layer { pointer-events: auto; }
+.widget-instance { position: absolute; width: 240px; height: 160px; cursor: move; }
+.widget-svg .zone-base rect { fill: rgba(15, 23, 42, 0.65); }
+.widget-svg .zone-surface rect { fill: rgba(30, 41, 59, 0.7); stroke: rgba(148, 163, 184, 0.5); }
+.widget-svg .zone-content text { fill: white; font: 600 22px sans-serif; }
+.widget-svg .zone-interactive rect { fill: rgba(71, 85, 105, 0.5); }
+.widget-svg .zone-state circle { fill: #22c55e; }

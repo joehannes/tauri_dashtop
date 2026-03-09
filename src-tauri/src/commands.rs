@@ -1,0 +1,10 @@
+#[path = "../commands/autostart.rs"]
+pub mod autostart;
+#[path = "../commands/github.rs"]
+pub mod github;
+#[path = "../commands/notify.rs"]
+pub mod notify;
+#[path = "../commands/secure.rs"]
+pub mod secure;
+#[path = "../commands/window.rs"]
+pub mod window;

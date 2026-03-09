@@ -1,0 +1,10 @@
+{
+  "name": "widget-pack",
+  "widgets": [
+    {
+      "id": "weather-widget",
+      "svg": "weather.svg",
+      "script": "weather.ts"
+    }
+  ]
+}

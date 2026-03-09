@@ -1,0 +1,8 @@
+<svg viewBox="0 0 400 240" xmlns="http://www.w3.org/2000/svg">
+  <g id="base" class="base"></g>
+  <g id="surface" class="surface"></g>
+  <g id="content" class="content"></g>
+  <g id="interactive" class="interactive"></g>
+  <g id="overlay" class="overlay"></g>
+  <g id="state" class="state"></g>
+</svg>
